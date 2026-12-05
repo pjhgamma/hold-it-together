@@ -1,0 +1,3 @@
+[TARGETLINE]18
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrTransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherTransformed\nДаже в таком виде.\nSPECEVENT : HoldItTogetherUntransformed\nНикогда не забывай этого, моя маленькая тень.\nSPECEVENT : HoldItTogetherEnd

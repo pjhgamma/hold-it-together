@@ -1,0 +1,5 @@
+[TARGETLINE]2
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrTransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nОА ОА, это моя тень. Я наблюдал за тобой.\nSPECEVENT : HoldItTogetherEnd
+[TARGETLINE]4
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nВдвойне приятно, с двумя вами! ОА!\nSPECEVENT : HoldItTogetherTransformed\n...Если ты всё ещё ты, конечно.\nSPECEVENT : HoldItTogetherEnd

@@ -1,0 +1,3 @@
+[TARGETLINE]26
+[ADDBEFORE]SPECEVENT : HoldItTogetherUntransformed\nНо твоё... похоже, не такое, как моё.\nSPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nЗаберёт ли оно и то, что в тебе, не знаю.\nSPECEVENT : HoldItTogetherTransformed\nВ тебе оно уже выросло до конца. Похоже ли оно на моё - я больше не могу сказать.\nВ моём случае мало что можно поделать. Возможно, и в твоём.\nИ всё же, если в тебе остался ты, старый путь открыт и для тебя.\nSPECEVENT : HoldItTogetherEnd

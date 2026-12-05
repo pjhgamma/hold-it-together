@@ -1,0 +1,4 @@
+[TARGETLINE]2
+[ADDAFTER]\nSPECEVENT : HoldItTogetherTransformed\n...Алло? Внутри ещё остался ты?\nSPECEVENT : HoldItTogetherEnd
+[TARGETLINE]18
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\n...И немного тебя.\nSPECEVENT : HoldItTogetherTransformed\n...А теперь ты. Весь ты.\nSPECEVENT : HoldItTogetherEnd

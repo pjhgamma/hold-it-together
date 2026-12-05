@@ -1,0 +1,10 @@
+[TARGETLINE]2
+[ADDBEFORE]SPECEVENT : HoldItTogetherUntransformed\nЗдравствуй! Ты цел, маленький спаситель!\nSPECEVENT : HoldItTogetherTransformed\n...Здравствуй, маленький спаситель.\n0 : 40 : ...\nЭто всё ещё... ты смотришь на меня?\nSPECEVENT : HoldItTogetherVanilla\n
+[TARGETLINE]4
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherEnd
+[TARGETLINE]8
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nТот, другой, что в тебе, тоже смотрит на меня, да?\n30 : 0 : Надеюсь... это было значимо для вас обоих.\nSPECEVENT : HoldItTogetherTransformed\nЭто вы вдвоём подарили мне это время. Надеюсь, то, что я чувствую, дойдёт и до малыша.\n30 : 0 : Надеюсь... это было значимо для вас обоих.\nSPECEVENT : HoldItTogetherVanilla
+[TARGETLINE]10
+[ADDAFTER]\nSPECEVENT : HoldItTogetherEnd

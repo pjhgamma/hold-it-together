@@ -1,0 +1,2 @@
+[TARGETLINE]10
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nИ если однажды ты пойдёшь туда, куда я не смогу последовать,\n...я приберегу для тебя место.\nSPECEVENT : HoldItTogetherTransformed\nИ тебе вовсе не нужно уходить сейчас, ведь так?\nSPECEVENT : HoldItTogetherEnd

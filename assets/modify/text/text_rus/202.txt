@@ -1,0 +1,2 @@
+[TARGETLINE]4
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nОхо... если только его не пожирает оно само?\nSPECEVENT : HoldItTogetherTransformed\nОхо... если только оно само себя уже не пожрало?\nSPECEVENT : HoldItTogetherEnd
