@@ -1,0 +1,2 @@
+[TARGETLINE]8
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nСтранно. Эта воля кажется совсем близко.\nSPECEVENT : HoldItTogetherTransformed\nТы тоже чувствуешь её сейчас, да?\nНе обращай на неё внимания. Что бы это ни было, сюда ему не добраться.\nSPECEVENT : HoldItTogetherEnd

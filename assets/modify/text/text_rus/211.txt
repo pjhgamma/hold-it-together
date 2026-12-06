@@ -1,0 +1,3 @@
+[TARGETLINE]4
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrTransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nВы двое заблудились?\nSPECEVENT : HoldItTogetherEnd

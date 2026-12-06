@@ -1,0 +1,2 @@
+[TARGETLINE]12
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nИ вы держались вместе, весь путь сюда.\nSPECEVENT : HoldItTogetherTransformed\n...Хотя, кажется, не все твои части смогли удержаться.\nSPECEVENT : HoldItTogetherEnd

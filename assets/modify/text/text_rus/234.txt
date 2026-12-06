@@ -1,0 +1,2 @@
+[TARGETLINE]6
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nХотя я так и не узнал, в какую сторону ты склоняешься...\nSPECEVENT : HoldItTogetherTransformed\nХотя в тебе, возможно, всё уже решено...\nSPECEVENT : HoldItTogetherEnd

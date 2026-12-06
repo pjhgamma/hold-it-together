@@ -1,0 +1,8 @@
+[TARGETLINE]16
+[ADDBEFORE]SPECEVENT : HoldItTogetherUntransformed\nИ ещё один, внутри тебя...?\nSPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[TARGETLINE]18
+[ADDAFTER]\nSPECEVENT : HoldItTogetherTransformed\nТы не-\n0 : 40 : ...\n...Что с тобой случилось, малыш?\nSPECEVENT : HoldItTogetherEnd
+[TARGETLINE]28
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[TARGETLINE]30
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\n20 : 0 : ...Кажется. Надеюсь.\nSPECEVENT : HoldItTogetherTransformed\n20 : 0 : Маленький друг. Я не скажу, что ты снова проснёшься.\nЕсли хоть что-то от тебя ещё может меня слышать...\n40 : 0 : пожалуйста, знай, что ты был добрым.\nSPECEVENT : HoldItTogetherEnd

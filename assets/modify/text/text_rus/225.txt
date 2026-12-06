@@ -1,0 +1,2 @@
+[TARGETLINE]8
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nНашёл ли я это предназначение сам, или его заложили во мне до пробуждения?\nМне всё равно. Но ты, похоже, из тех, кто об этом задумывается.\nSPECEVENT : HoldItTogetherTransformed\nЯ рад, что мы разделяем это, ты и я.\nSPECEVENT : HoldItTogetherEnd

@@ -1,0 +1,5 @@
+[TARGETLINE]12
+[ADDBEFORE]SPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[TARGETLINE]20
+[ADDBEFORE]SPECEVENT : HoldItTogetherUntransformed\nУсыпанный звёздным светом...\nSPECEVENT : HoldItTogetherVanillaOrUntransformed\n
+[ADDAFTER]\nSPECEVENT : HoldItTogetherTransformed\nМаленький бог? ...Нет. Тоже нет.\n...Но что же ты ТАКОЕ?\nSPECEVENT : HoldItTogetherEnd

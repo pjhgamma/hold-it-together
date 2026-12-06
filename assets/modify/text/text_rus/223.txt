@@ -1,0 +1,2 @@
+[TARGETLINE]4
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nНо никто не совсем как ты.\nВ тебе есть что-то старше меня. Как любопытно!\nSPECEVENT : HoldItTogetherTransformed\nА ты! Я вижу, ты тоже вкусил!\nSPECEVENT : HoldItTogetherEnd

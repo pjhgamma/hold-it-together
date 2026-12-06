@@ -1,0 +1,2 @@
+[TARGETLINE]44
+[ADDAFTER]\nSPECEVENT : HoldItTogetherUntransformed\nТы там не один, так?\n...Хорошо. Иди так далеко, как сможешь. Вы оба.\nSPECEVENT : HoldItTogetherTransformed\nДля тебя тоже будет «следующий»?\nSPECEVENT : HoldItTogetherEnd

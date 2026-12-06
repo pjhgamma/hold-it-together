@@ -1,0 +1,43 @@
+pjhgamma.holdittogether-name|Держаться вместе
+pjhgamma.holdittogether-description|Две личности в одном теле: слизнекот и гниль. Незавершённый ответ на Великую Проблему, слишком тяжёлый, чтобы удержать его в одиночку.
+
+Slugcats|Слизнекоты
+Applies the mod when playing as this slugcat|Применяет мод при игре за этого слизнекота
+
+Other|Прочее
+Hallucination volume|Громкость галлюцинаций
+Changes the volume of the hallucination|Громкость галлюцинации
+Custom rot colors|Свой цвет гнили
+Uses custom colors for the rot|Задаёт собственный цвет гнили
+Rot body|Тело гнили
+Colors the rot's body|Задаёт цвет тела гнили
+Rot eyes|Глаза гнили
+Colors the rot's eyes|Задаёт цвет глаз гнили
+
+Cheats|Читы
+No blindness|Без слепоты
+Shows the room without the rot's darkness|Показывает комнату без тьмы гнили
+No death in sleep|Без смерти во сне
+Keeps the body from dying in its sleep|Не даёт телу умереть во сне
+Stage lock|Зафиксировать стадию
+Keeps the stage when sleeping|Сохраняет стадию во время сна
+Stage down|Уменьшить стадию
+Lowers the stage with this key|Опускает стадию по нажатию этой клавиши
+Stage up|Увеличить стадию
+Raises the stage with this key|Поднимает стадию по нажатию этой клавиши
+Feed slugcat|Кормить слизнекота
+Gives the slugcat a food pip with this key|Восполняет слизнекоту одну единицу еды по нажатию этой клавиши
+Feed rot|Кормить гниль
+Gives the rot a food pip with this key|Даёт гнили одну единицу еды по нажатию этой клавиши
+Transformed body health|Здоровье изменённого тела
+Sets how much harm the transformed body can take|Задаёт, какой урон способно выдержать изменённое тело
+
+The rot is fading.|Гниль угасает.
+The slugcat is fading.|Слизнекот угасает.
+The rot has overgrown the body.|Гниль захватила тело.
+The body is starving.|Тело голодает.
+
+...So that is what was growing in you.|...Значит, вот что росло в тебе.
+...You're moving? No... that isn't you, is it?|...Ты двигаешься? Нет... ведь это не ты?
+...It gets up again? OA... no. Something else got up.|...Оно снова поднимается? ХОА... нет. Поднялось что-то другое.
+Rise, friend! ...Friend?|Вставай, друг! ...Друг?
