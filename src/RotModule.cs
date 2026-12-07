@@ -108,8 +108,6 @@ internal partial class RotModule : DaddyLongLegs.IHaveRotParts, DaddyLongLegs.IH
 
     public int Stage => _system.Stage;
 
-    public float RotShare => (Stage + 1f) / (SystemState.MaxStage + 1);
-
     public bool IsRotLeading => StageFronter == Alter.Rot;
 
     public bool IsTransformed => _system.IsTransformed;
@@ -148,7 +146,7 @@ internal partial class RotModule : DaddyLongLegs.IHaveRotParts, DaddyLongLegs.IH
 
     public bool IsActiveTentacle(int number) => IsCurrentTentacle(number) && number - _firstTentacle < _activeTentacleCount;
 
-    public bool IsShownTentacle(int number) => IsActiveTentacle(number) || number < Mathf.RoundToInt(RotGrowth * RotShare * _allTentacles.Length);
+    public bool IsShownTentacle(int number) => IsActiveTentacle(number) || number < Mathf.RoundToInt(RotGrowth * VoidSeaRot * _allTentacles.Length);
 
     public void Update(bool eu)
     {

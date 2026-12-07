@@ -22,6 +22,8 @@ internal partial class RotModule
 
     public float RotGrowth => Mathf.InverseLerp(RotGrowthStart, RotGrowthEnd, Morph);
 
+    public float VoidSeaRot => (Stage + 1f) / (SystemState.MaxStage + 1);
+
     private float Morph => _body.watchermorphBody?.watcherMorph ?? 0f;
 
     private void UpdateVoidSea(Room room)
@@ -61,7 +63,7 @@ internal partial class RotModule
 
     private void Scatter(Room room)
     {
-        if (Random.value >= RotShare * 0.1f)
+        if (Random.value >= VoidSeaRot * 0.1f)
         {
             return;
         }

@@ -671,7 +671,7 @@ internal class RotGraphics : DaddyGraphics.IHaveRotGraphics
 
     private bool IsStageEye(int index) => _module.IsTransformed ? index >= SmallEyeCount : index < StageEyeCount;
 
-    private bool IsMorphEye(int index) => _module.IsMorphing && !_module.IsTransformed && index >= StageEyeCount && index < StageEyeCount + Mathf.RoundToInt(_module.RotShare * (_eyes.Length - StageEyeCount));
+    private bool IsMorphEye(int index) => _module.IsMorphing && !_module.IsTransformed && index >= StageEyeCount && index < StageEyeCount + Mathf.RoundToInt(_module.VoidSeaRot * (_eyes.Length - StageEyeCount));
 
     private float MorphHalfWidth(WatchermorphBody morph, int index) => morph.width * (1f - _morphSpots[index].x);
 

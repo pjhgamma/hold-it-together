@@ -43,7 +43,7 @@ internal static class VoidSeaHooks
         {
             FSprite light = sLeaser.sprites[1];
 
-            light.color = light.color with { a = light.color.a * Mathf.Max(0f, 1f - module.RotShare) };
+            light.color = light.color with { a = light.color.a * Mathf.Max(0f, 1f - module.VoidSeaRot) };
         }
     }
 
