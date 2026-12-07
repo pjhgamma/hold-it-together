@@ -14,6 +14,8 @@ internal static class Config
 
     public static Configurable<Color> RotEyeColor = null!;
 
+    public static Configurable<bool> RottedMeows = null!;
+
     public static Configurable<bool> NoBlindness = null!;
 
     public static Configurable<bool> NoSleepDeath = null!;
@@ -42,6 +44,7 @@ internal static class Config
         CustomRotColors = oi.config.Bind("CustomRotColors", false);
         RotBodyColor = oi.config.Bind("RotBodyColor", new Color(0f, 0f, 0f));
         RotEyeColor = oi.config.Bind("RotEyeColor", new Color(0f, 0f, 1f));
+        RottedMeows = oi.config.Bind("RottedMeows", true);
 
         NoBlindness = oi.config.Bind("NoBlindness", false);
         NoSleepDeath = oi.config.Bind("NoSleepDeath", false);

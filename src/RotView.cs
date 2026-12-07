@@ -38,14 +38,7 @@ internal partial class RotView : HudPart
                 return 0f;
             }
 
-            int stage = system.SwitchedFronter switch
-            {
-                Alter.Rot => SystemState.MaxStage,
-                Alter.Slugcat => 0,
-                _ => system.Stage
-            };
-
-            return Mathf.Sqrt(stage) * (1f - system.Dissolve) / 2f;
+            return SystemState.RotLevelOf(system.SwitchedStage) * (1f - system.Dissolve);
         }
     }
 

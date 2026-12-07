@@ -1,0 +1,1 @@
+[ADD]HoldItTogetherRotMeow/dopplerFac=0/rangeFac=1 : HoldItTogetherRotMeow/vol=0.6/maxPitch=1.1/minPitch=0.9

@@ -67,6 +67,7 @@ internal class RemixMenu : OptionInterface
         string volumeLabel = Translation.Of("Hallucination volume");
         float volumeLabelWidth = LabelTest.GetWidth(volumeLabel);
         string colorDescription = Translation.Of("Uses custom colors for the rot");
+        string meowDescription = Translation.Of("Rots Push to Meow's meows as the rot grows");
 
         otherTab.AddItems(
             new OpLabel(new Vector2(Padding, 560f), new Vector2(volumeLabelWidth, 30f), volumeLabel, FLabelAlignment.Left),
@@ -76,7 +77,9 @@ internal class RemixMenu : OptionInterface
             new OpLabel(new Vector2(Padding, 490f), new Vector2(150f, 24f), Translation.Of("Rot body"), FLabelAlignment.Left) { description = Translation.Of("Colors the rot's body") },
             new OpColorPicker(Config.RotBodyColor, new Vector2(Padding, 335f)),
             new OpLabel(new Vector2(Padding + Spacing + 150f, 490f), new Vector2(150f, 24f), Translation.Of("Rot eyes"), FLabelAlignment.Left) { description = Translation.Of("Colors the rot's eyes") },
-            new OpColorPicker(Config.RotEyeColor, new Vector2(Padding + Spacing + 150f, 335f))
+            new OpColorPicker(Config.RotEyeColor, new Vector2(Padding + Spacing + 150f, 335f)),
+            new OpCheckBox(Config.RottedMeows, new Vector2(Padding, 300f)) { description = meowDescription },
+            new OpLabel(new Vector2(Padding + Spacing, 300f), new Vector2(CanvasSize - Padding * 2 - Spacing, 24f), Translation.Of("Rotted meows"), FLabelAlignment.Left) { description = meowDescription }
         );
 
         OpLabel cheatWarning = new(new Vector2(Padding, 430f), new Vector2(CanvasSize - Padding * 2, 30f), Translation.Of("The following cheats contain spoilers.") + Environment.NewLine + Translation.Of("Are you sure you want to continue?"), FLabelAlignment.Center) { color = _cheatColor };

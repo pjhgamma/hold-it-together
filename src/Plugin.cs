@@ -18,7 +18,11 @@ public class Plugin : BaseUnityPlugin
 
     public const string Version = "0.1.0";
 
+    static Plugin() => RotMeows.RegisterSound();
+
     public static void LogNotPatched(ILCursor c) => Debug.LogError($"[{Name}] {c.Method.FullName} was not patched");
+
+    public static void LogWarning(string message) => Debug.LogWarning($"[{Name}] {message}");
 
     private void OnEnable()
     {
@@ -32,6 +36,7 @@ public class Plugin : BaseUnityPlugin
         DreamHooks.Apply();
         VoidSeaHooks.Apply();
         DialogueHooks.Apply();
+        RotMeowHooks.Apply();
     }
 
     private void OnDisable()
@@ -46,6 +51,7 @@ public class Plugin : BaseUnityPlugin
         DreamHooks.Undo();
         VoidSeaHooks.Undo();
         DialogueHooks.Undo();
+        RotMeowHooks.Undo();
     }
 
     private void On_RainWorld_OnModsInit(On.RainWorld.orig_OnModsInit orig, RainWorld self)

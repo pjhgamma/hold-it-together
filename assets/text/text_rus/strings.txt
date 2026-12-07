@@ -31,6 +31,8 @@ Feed rot|Кормить гниль
 Gives the rot a food pip with this key|Даёт гнили одну единицу еды по нажатию этой клавиши
 Transformed body health|Здоровье изменённого тела
 Sets how much harm the transformed body can take|Задаёт, какой урон способно выдержать изменённое тело
+Rotted meows|Гнилое мяуканье
+Rots Push to Meow's meows as the rot grows|Делает мяуканье Push to Meow гнилым по мере роста гнили
 
 The rot is fading.|Гниль угасает.
 The slugcat is fading.|Слизнекот угасает.

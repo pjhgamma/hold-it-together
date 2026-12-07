@@ -10,6 +10,13 @@ internal partial class SystemState
 
     public bool IsHallucinating { get; private set; }
 
+    public int SwitchedStage => SwitchedFronter switch
+    {
+        Alter.Rot => MaxStage,
+        Alter.Slugcat => 0,
+        _ => Stage
+    };
+
     public void UpdateSwitch(RainCycle rain, bool hasInput)
     {
         Alter? other = hasInput ? SwitchAlterOf(Stage) : null;

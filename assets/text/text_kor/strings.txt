@@ -13,6 +13,8 @@ Rot body|부패 몸
 Colors the rot's body|부패의 몸 색 정하기
 Rot eyes|부패 눈
 Colors the rot's eyes|부패의 눈 색 정하기
+Rotted meows|부패된 울음
+Rots Push to Meow's meows as the rot grows|부패가 자랄수록 Push to Meow의 울음을 부패시키기
 
 Cheats|치트
 No blindness|어둠 없음

@@ -50,6 +50,8 @@ internal partial class SystemState
 
     public static bool IsSlugcatSide(int stage) => stage * 2 < MaxStage;
 
+    public static float RotLevelOf(int stage) => Mathf.Sqrt(stage) / 2f;
+
     public static int QuartersOf(PlayerState state) => state.foodInStomach * 4 + state.quarterFoodPoints;
 
     public void ChangeStage(int change)
